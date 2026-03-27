@@ -1,0 +1,8 @@
+#!/bin/bash
+useradd minirepo
+
+systemctl daemon-reload
+systemctl enable minirepo
+systemctl start minirepo
+
+exit 0;

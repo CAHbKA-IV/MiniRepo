@@ -1,0 +1,8 @@
+#!/bin/bash
+
+systemctl stop minirepo
+systemctl disable minirepo
+
+userdel minirepo
+
+exit 0;

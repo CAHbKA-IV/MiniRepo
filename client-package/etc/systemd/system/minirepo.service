@@ -1,0 +1,11 @@
+[Unit]
+Description=MiniRepo Appstore service
+
+[Service]
+ExecStart=/opt/minirepo/mini_httpd -h 127.0.0.1 -p 8009 -c 'cgi-bin/*' -d /opt/minirepo -u minirepo -l /opt/minirepo/mini_httpd.log
+ExecStop=kill $(pgrep mini_httpd)
+Type=oneshot
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

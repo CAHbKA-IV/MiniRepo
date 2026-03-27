@@ -1,0 +1,9 @@
+Package: asr-aptwebui
+Version: 1.08stra18
+Section: admin
+Priority: extra
+Architecture: all
+Maintainer: Alexander Denisenko (denisenko_au@mfnso.ru)
+Depends: yandex-browser-stable | yandex-browser-corporate | chromium | firefox
+Description: Центр программного обеспечения
+ Предоставляет пользователю web-интерфейс для установки и удаления приложений без участия системного администратора.

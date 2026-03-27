@@ -1,0 +1,11 @@
+Package: asr-sw-far2l
+Section: misc
+Priority: extra
+Version: 1.00astra18
+Architecture: all
+Maintainer: Administrator <sysadm@mfnso.ru>
+Pre-Depends:
+Depends: libxerces-c3.2, far2l-nowx
+Description: Far Manager
+ файловый менеджер, вдохновлённый классическим Norton Commander. Он предоставляет двухпанельный интерфейс, поддерживает работу с архивами, FTP/SFTP, подсветку синтаксиса в редакторе.
+ Программа удобна для управления файлами, сравнения каталогов и выполнения расширенных операций с файлами.

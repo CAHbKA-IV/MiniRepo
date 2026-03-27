@@ -1,0 +1,5 @@
+minirepo  ALL=NOPASSWD:/bin/apt-get -y -q install asr-*
+minirepo  ALL=NOPASSWD:/bin/apt-get -y -q reinstall asr-*
+minirepo  ALL=NOPASSWD:/bin/apt-get -y -q remove asr-*
+minirepo  ALL=NOPASSWD:/bin/apt-get -y -q autoremove
+minirepo  ALL=NOPASSWD:/bin/apt-get update

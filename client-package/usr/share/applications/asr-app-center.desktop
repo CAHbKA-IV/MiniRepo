@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Центр программного обеспечения
+Type=Link
+NoDisplay=false
+Icon=astra-simplified
+Hidden=false
+URL=http://localhost:8009/
